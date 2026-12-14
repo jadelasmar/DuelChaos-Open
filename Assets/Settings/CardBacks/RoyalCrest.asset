@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 242caf86a41cbb1439513f61486383a0, type: 3}
+  m_Name: RoyalCrest
+  m_EditorClassIdentifier: DuelChaos.View::DuelChaos.View.CardBackDefinition
+  full: {fileID: 21300000, guid: d2c4d50d547686c4f8867a818415e82b, type: 3}
+  noCore: {fileID: 21300000, guid: 5e0b29c7c5513424786f996d9c121cfd, type: 3}
+  core: {fileID: 21300000, guid: be05fa6cd3e16444f972e2345de32729, type: 3}
+  mode: 2
+  direction: {x: 0, y: 0}
+  seconds: 7
+  tint: {r: 1, g: 0.84313726, b: 0.41568628, a: 1}
+  coreSeconds: 2.6

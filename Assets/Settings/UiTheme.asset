@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff60725bd9d7e3e46b32fa77d9a7f490, type: 3}
+  m_Name: UiTheme
+  m_EditorClassIdentifier: DuelChaos.View::DuelChaos.View.UiTheme
+  bg: {r: 0.02745098, g: 0.03137255, b: 0.050980393, a: 1}
+  panel: {r: 0.07058824, g: 0.08235294, b: 0.1254902, a: 1}
+  well: {r: 0.043137256, g: 0.050980393, b: 0.078431375, a: 1}
+  raised: {r: 0.101960786, g: 0.11764706, b: 0.16862746, a: 1}
+  hover: {r: 0.13725491, g: 0.15686275, b: 0.21960784, a: 1}
+  rim: {r: 0.9372549, g: 0.91764706, b: 0.9607843, a: 0.08}
+  shadow: {r: 0, g: 0, b: 0, a: 0.55}
+  sheen: {r: 1, g: 1, b: 1, a: 1}
+  edge: {r: 0.019607844, g: 0.019607844, b: 0.039215688, a: 1}
+  line: {r: 0.16470589, g: 0.1882353, b: 0.25882354, a: 1}
+  text: {r: 0.9372549, g: 0.91764706, b: 0.9607843, a: 1}
+  muted: {r: 0.6039216, g: 0.5921569, b: 0.69803923, a: 1}
+  focus: {r: 1, g: 0.47843137, b: 0.18431373, a: 1}
+  you: {r: 1, g: 0.47843137, b: 0.18431373, a: 1}
+  foe: {r: 0.18431373, g: 0.8392157, b: 0.76862746, a: 1}
+  danger: {r: 1, g: 0.3019608, b: 0.41568628, a: 1}
+  critical: {r: 1, g: 0.9411765, b: 0.76862746, a: 1}
+  working: {r: 0.96862745, g: 0.69803923, b: 0.57254905, a: 1}
+  attack: {r: 0.18431373, g: 0.8392157, b: 0.76862746, a: 1}
+  attacker: {r: 1, g: 0.9411765, b: 0.76862746, a: 1}
+  battleWin: {r: 1, g: 0.47843137, b: 0.18431373, a: 1}
+  battleDraw: {r: 0.6039216, g: 0.5921569, b: 0.69803923, a: 1}
+  battleLose: {r: 0.18431373, g: 0.8392157, b: 0.76862746, a: 1}
+  battleUnknown: {r: 0.9372549, g: 0.91764706, b: 0.9607843, a: 1}
+  affectStop: {r: 0.18431373, g: 0.8392157, b: 0.76862746, a: 1}
+  affectUp: {r: 1, g: 0.47843137, b: 0.18431373, a: 1}
+  affectDown: {r: 0.6039216, g: 0.5921569, b: 0.69803923, a: 1}
+  affectMove: {r: 0.9372549, g: 0.91764706, b: 0.9607843, a: 1}
+  statUp: {r: 1, g: 0.47843137, b: 0.18431373, a: 1}
+  statDown: {r: 0.18431373, g: 0.8392157, b: 0.76862746, a: 1}
+  monsterColour: {r: 1, g: 0.47843137, b: 0.18431373, a: 1}
+  spellTrapColour: {r: 0.18431373, g: 0.8392157, b: 0.76862746, a: 1}
+  fieldColour: {r: 0.6039216, g: 0.5921569, b: 0.69803923, a: 1}
+  bannerFill: {r: 0.2025098, g: 0.11184314, b: 0.07498039, a: 1}
+  toastFill: {r: 0.2025098, g: 0.08007844, b: 0.116627455, a: 1}
+  scrim: {r: 0.01372549, g: 0.015686275, b: 0.025490196, a: 1}
+  board:
+    edgeAlpha: 0.32
+    outlineWidth: 1.5
+    glassFill: 0.35
+    glassFillDark: 0.55
+    labelAlpha: 0.45
+    tilt: 20
+    activeAlpha: 0.9
+    activeFade: 0.4
+  displayFont: {fileID: 11400000, guid: 73f1db2208e93724db65eb2aca44cbda, type: 2}
+  headingFont: {fileID: 11400000, guid: 506c5e709d029a6409fdfb55d202cabc, type: 2}
+  bodyFont: {fileID: 11400000, guid: efedb3f4ba38fc648a0257a298911c40, type: 2}
+  labelFont: {fileID: 11400000, guid: c57a1932d8a83624baf2a343c5becb80, type: 2}
+  bodyRegular: {fileID: 11400000, guid: 8aa9a039c79fb4a4388cf6db151fc7db, type: 2}
+  bodyBold: {fileID: 11400000, guid: 506c5e709d029a6409fdfb55d202cabc, type: 2}
+  layoutJson: {fileID: 4900000, guid: ce899a5342811b54f8371bced8e1857a, type: 3}
+  frames:
+  - {fileID: 21300000, guid: df49ccc5e39ee57429e09e7c777fe2af, type: 3}
+  - {fileID: 21300000, guid: 336c2525eed4dcf43b93e4fec711be77, type: 3}
+  - {fileID: 21300000, guid: 36cfac6922c80c34fac3c81d15398e29, type: 3}
+  - {fileID: 21300000, guid: 861e5f7ec09add945948068e320b9c3e, type: 3}
+  - {fileID: 21300000, guid: d993f643dc8b02d4185dc968b1351698, type: 3}
+  - {fileID: 21300000, guid: 1a928b9a11572d64dadf1750b8fe286e, type: 3}
+  - {fileID: 21300000, guid: 67b838d3aed21354e83e6e6d1eba3300, type: 3}
+  brackets:
+  - {fileID: 21300000, guid: 68d61e24824649345bbd60e69ba2d797, type: 3}
+  - {fileID: 21300000, guid: 5caf4fa9e17f80a44ac98c3a10f0d6dc, type: 3}
+  - {fileID: 21300000, guid: af6776028ab8bff41bac5d581affe0dd, type: 3}
+  - {fileID: 21300000, guid: d5aa338d391c03b4b8110518c158fab0, type: 3}
+  - {fileID: 21300000, guid: 231b0708380f1414594d590d34b31a94, type: 3}
+  - {fileID: 21300000, guid: 0cd7e46e4afba274baec007e9ffddaa2, type: 3}
+  - {fileID: 21300000, guid: adcd78e543e71544da907f759478b594, type: 3}
+  levelPips:
+  - {fileID: 21300000, guid: 9992feac9f05e2b42819678d709a5dda, type: 3}
+  - {fileID: 21300000, guid: 9992feac9f05e2b42819678d709a5dda, type: 3}
+  - {fileID: 21300000, guid: 9992feac9f05e2b42819678d709a5dda, type: 3}
+  - {fileID: 21300000, guid: 9992feac9f05e2b42819678d709a5dda, type: 3}
+  - {fileID: 21300000, guid: 9992feac9f05e2b42819678d709a5dda, type: 3}
+  - {fileID: 21300000, guid: 9992feac9f05e2b42819678d709a5dda, type: 3}
+  - {fileID: 21300000, guid: 9992feac9f05e2b42819678d709a5dda, type: 3}
+  iconQuick: {fileID: 21300000, guid: b50232d47423a634e91e9979b28da3ba, type: 3}
+  iconCounter: {fileID: 21300000, guid: 99718b8259ac84c49ba1165fd25b4cb1, type: 3}
+  iconPlus: {fileID: 21300000, guid: 076f8366de7c68a469da3cbdf3272eea, type: 3}
+  iconSearch: {fileID: 21300000, guid: 462e47759296627459fc1d2484d32509, type: 3}
+  iconClose: {fileID: 21300000, guid: 5e286d92345d618429cad521757a7599, type: 3}
+  iconMinus: {fileID: 21300000, guid: 0eb3dbb1a6aa6c841b1c5fe7d5edf436, type: 3}
+  iconCheck: {fileID: 21300000, guid: a69a4b0e403e7a4449c0e2f3ce1cdbd1, type: 3}
+  iconChevron: {fileID: 21300000, guid: 227d9c085743ae548b29435c3f15ed9a, type: 3}
+  iconDot: {fileID: 21300000, guid: 9c200b5f53bcd634b9665bc4cd683c9d, type: 3}
+  iconUndo: {fileID: 21300000, guid: d87b8ef17b54c2745a560831e9b52cec, type: 3}
+  iconCopy: {fileID: 21300000, guid: 6c2a53559cbbe2440b22729ce7d37434, type: 3}
+  iconPaste: {fileID: 21300000, guid: f68f31ad3b68a2749ae1359d4f2fb571, type: 3}
+  iconTrash: {fileID: 21300000, guid: b053c84a9d5453a4e9be80256afc3b1f, type: 3}
+  iconSort: {fileID: 21300000, guid: f60e8c5d49c7cfb44b02fd327f563ca3, type: 3}
+  iconFilter: {fileID: 21300000, guid: 06b377f07f57c444a9d4018a8965badf, type: 3}
+  iconBack: {fileID: 21300000, guid: d2514f0ea69a1a64ea538792618d7ce8, type: 3}
+  cardBack: {fileID: 21300000, guid: c029adba204e138469fdf8bcbaa80098, type: 3}
+  cardBacks:
+  - {fileID: 11400000, guid: dafe137ce016a804195b1c61fa52c72f, type: 2}
+  - {fileID: 11400000, guid: 9b3bd95409dc12442839b4d111617273, type: 2}
+  - {fileID: 11400000, guid: d987f818f7a16244db2e5cea5bcfe104, type: 2}
+  - {fileID: 11400000, guid: b3e8335e49c61b642956d652a5f9ee34, type: 2}
+  - {fileID: 11400000, guid: 6d56ea59a6c0b444fb0b350ab5fffdca, type: 2}
+  - {fileID: 11400000, guid: 67695f1fd14b67841ac7b2c6c9606fbf, type: 2}
+  - {fileID: 11400000, guid: b09fe16364534c44d862452fe53df409, type: 2}
+  defaultBack: {fileID: 11400000, guid: dafe137ce016a804195b1c61fa52c72f, type: 2}
+  slotSelectable: {fileID: 21300000, guid: a9c4d456590ab3f48b8cff5dfc72faf2, type: 3}
+  zoneMonster: {fileID: 21300000, guid: 95ebd420d4a2e644f93151e032eb3a94, type: 3}
+  zoneSpellTrap: {fileID: 21300000, guid: 249c79151ccbed64c8ac0de3d3a74e54, type: 3}
+  zoneField: {fileID: 21300000, guid: a1736ce4051e6bf4c9da117c3a43a3d5, type: 3}
+  zoneGrave: {fileID: 21300000, guid: bc8a3cfed33376b44bb9babbefd689a7, type: 3}
+  zoneDeck: {fileID: 21300000, guid: fd8259fe54da1d2469c73ed65e1074a1, type: 3}
+  zoneFusion: {fileID: 21300000, guid: a9086c3ae3f98344ea69d8ec217d214b, type: 3}
+  zoneBanished: {fileID: 21300000, guid: 7f2b5d865dec20a428723310e47a390f, type: 3}

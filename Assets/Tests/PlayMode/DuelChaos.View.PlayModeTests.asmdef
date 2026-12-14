@@ -1,0 +1,27 @@
+{
+    "name": "DuelChaos.View.PlayModeTests",
+    "rootNamespace": "DuelChaos.View.PlayTests",
+    "references": [
+        "DuelChaos.Engine",
+        "DuelChaos.View",
+        "DuelChaos.Tests.Support",
+        "PrimeTween.Runtime",
+        "Unity.TextMeshPro",
+        "Unity.InputSystem",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

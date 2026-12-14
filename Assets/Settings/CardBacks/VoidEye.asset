@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 242caf86a41cbb1439513f61486383a0, type: 3}
+  m_Name: VoidEye
+  m_EditorClassIdentifier: DuelChaos.View::DuelChaos.View.CardBackDefinition
+  full: {fileID: 21300000, guid: 164c84ead1e675d45a82076bd212f956, type: 3}
+  noCore: {fileID: 21300000, guid: 50418a0ed655d3c4789cdb46f30ff033, type: 3}
+  core: {fileID: 21300000, guid: 7c15211f7387a164d94bdbd0ff78624f, type: 3}
+  mode: 1
+  direction: {x: 0, y: 0}
+  seconds: 3
+  tint: {r: 0.77254903, g: 0.54509807, b: 1, a: 1}
+  coreSeconds: 2.6

@@ -1,0 +1,22 @@
+{
+    "name": "DuelChaos.View.Editor",
+    "rootNamespace": "DuelChaos.View.Editor",
+    "references": [
+        "DuelChaos.Engine",
+        "DuelChaos.View",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,11 @@
+<linker>
+  <!-- Our own code is small and uses reflection-like lookups (card effect registry by name, JsonUtility on [Serializable] data): keep it whole when stripping. -->
+  <assembly fullname="DuelChaos.Engine" preserve="all"/>
+  <assembly fullname="DuelChaos.View" preserve="all"/>
+  <!-- Mono creates System.Configuration.ExeConfigurationHost by reflection when ServicePointManager / HttpWebRequest start (every HTTPS, HttpClient and ClientWebSocket call).
+       Stripped, they throw "Error Initializing the configuration system" and online play fails in a Windows player. Check: -relayselfcheck (RelaySelfCheck.cs). -->
+  <assembly fullname="System.Configuration" preserve="all"/>
+  <assembly fullname="System">
+    <namespace fullname="System.Net.Configuration" preserve="all"/>
+  </assembly>
+</linker>

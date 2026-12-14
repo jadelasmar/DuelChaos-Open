@@ -1,0 +1,20 @@
+apply plugin: 'com.android.library'
+
+// Unity copies this file as it is: its **APIVERSION** placeholders are filled only in Unity's own templates, never in an .androidlib.
+// The values come from the gradle.properties that Unity writes at the root of the generated project.
+android {
+    namespace "com.duelchaos.net"
+    compileSdk project.property('unity.compileSdkVersion') as int
+
+    defaultConfig {
+        minSdk project.property('unity.minSdkVersion') as int
+    }
+
+    // The manifest sits at the root of the .androidlib; Gradle's default is src/main/, so without this line it is silently ignored (no multicast permission,
+    // no Google sign-in return link, no update provider reach the APK).
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+        }
+    }
+}

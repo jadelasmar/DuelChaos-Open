@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99c637252c93e4040b5c6cb7d59baa47, type: 3}
+  m_Name: CardLibrary
+  m_EditorClassIdentifier: DuelChaos.View::DuelChaos.View.CardLibrary
+  cardsJson: {fileID: 4900000, guid: 09ef0f6e0ae655a4bb8154d9fd7a3a80, type: 3}
+  sprites:
+  - key: icon:LevelOrb
+    sprite: {fileID: 21300000, guid: 6004bc5482866b3448e824716d25c243, type: 3}
+  - key: icon:Attributes/DARK
+    sprite: {fileID: 21300000, guid: 145d9d47a2ba7b74ba03a01fc4cd5eb8, type: 3}
+  - key: icon:Attributes/EARTH
+    sprite: {fileID: 21300000, guid: dd2e2ace7d760bd4189fa31fd25e3872, type: 3}
+  - key: icon:Attributes/FIRE
+    sprite: {fileID: 21300000, guid: f7036bb437058ff478efa8b1f9a11462, type: 3}
+  - key: icon:Attributes/LIGHT
+    sprite: {fileID: 21300000, guid: 8cc0c63a9a6b01c45848c98af6b80301, type: 3}
+  - key: icon:Attributes/SPELL
+    sprite: {fileID: 21300000, guid: 3bbd55d7017ae9f46b99acf0f5469529, type: 3}
+  - key: icon:Attributes/TRAP
+    sprite: {fileID: 21300000, guid: d4abd84d3f04e2a48bd208a6aa637fc6, type: 3}
+  - key: icon:Attributes/WATER
+    sprite: {fileID: 21300000, guid: 51f402504356b6844acca656ca2e85e1, type: 3}
+  - key: icon:Attributes/WIND
+    sprite: {fileID: 21300000, guid: d59d56ae6c012aa4db7827fc55153397, type: 3}
+  - key: icon:Subtypes/Continuous
+    sprite: {fileID: 21300000, guid: bb62a62d8d2779141a08d2df6a42e3f5, type: 3}
+  - key: icon:Subtypes/Counter
+    sprite: {fileID: 21300000, guid: 9fa3fae642f66bd49ab2d6bdd30dc65d, type: 3}
+  - key: icon:Subtypes/Equip
+    sprite: {fileID: 21300000, guid: f28616b351f4fbc418c9638771db982c, type: 3}
+  - key: icon:Subtypes/Field
+    sprite: {fileID: 21300000, guid: 08932d0db2df5f146affe2e929fc73ac, type: 3}
+  - key: icon:Subtypes/Normal
+    sprite: {fileID: 21300000, guid: e0b9925ae9b2c8449ae9129388e7f66e, type: 3}
+  - key: icon:Subtypes/Quick
+    sprite: {fileID: 21300000, guid: 6d4e00ac62222ff4a99fdf710c0bf5a0, type: 3}
+  - key: icon:Subtypes/Ritual
+    sprite: {fileID: 21300000, guid: 5a671330038a6724380538f62ffb0a85, type: 3}
+  - key: icon:Types/Aqua
+    sprite: {fileID: 21300000, guid: d33a6a06f51c75847890f9df51a0d1e1, type: 3}
+  - key: icon:Types/Beast
+    sprite: {fileID: 21300000, guid: 34061a228efa57c4b8dec85191eb949c, type: 3}
+  - key: icon:Types/Dinosaur
+    sprite: {fileID: 21300000, guid: 573e25d99de3d6746b5e646885098faa, type: 3}
+  - key: icon:Types/Dragon
+    sprite: {fileID: 21300000, guid: 1f22748cbcfeb994097c81ac10bc9a5e, type: 3}
+  - key: icon:Types/Fairy
+    sprite: {fileID: 21300000, guid: a14c7ac550d24734b958d06d8e0e2da6, type: 3}
+  - key: icon:Types/Fiend
+    sprite: {fileID: 21300000, guid: bdec3013729fe57468e288cac02b10d4, type: 3}
+  - key: icon:Types/Fish
+    sprite: {fileID: 21300000, guid: d710e5c79a475594995b406c937dfacf, type: 3}
+  - key: icon:Types/Machine
+    sprite: {fileID: 21300000, guid: c8b0c7ad4aeff1340ae72e1ed500d2af, type: 3}
+  - key: icon:Types/Pyro
+    sprite: {fileID: 21300000, guid: 95e2fac95d327f64c86540769b4bc956, type: 3}
+  - key: icon:Types/Rock
+    sprite: {fileID: 21300000, guid: 0bdd0179823badd4a9efed7b23b0132e, type: 3}
+  - key: icon:Types/Spellcaster
+    sprite: {fileID: 21300000, guid: b37f7cfbedea0b74f9f425fcfcac4160, type: 3}
+  - key: icon:Types/Warrior
+    sprite: {fileID: 21300000, guid: c192714818249a14188319a797b5a1a3, type: 3}
+  - key: icon:Types/Winged_Beast
+    sprite: {fileID: 21300000, guid: ead751352c9830e4bbb214d3ae490a4a, type: 3}
+  - key: placeholder:DARK
+    sprite: {fileID: 21300000, guid: aea91c7ec268c5d4884d0b9c6ddf96d3, type: 3}
+  - key: placeholder:EARTH
+    sprite: {fileID: 21300000, guid: 8c252c03d1533d841b11024020a62369, type: 3}
+  - key: placeholder:FIRE
+    sprite: {fileID: 21300000, guid: 9652ca0261293be47af61a11aac05f9e, type: 3}
+  - key: placeholder:LIGHT
+    sprite: {fileID: 21300000, guid: 2a596cc8b45916a49af59c6716eaf069, type: 3}
+  - key: placeholder:SPELL
+    sprite: {fileID: 21300000, guid: 9c1387af1fb05c24195d16d11be6561d, type: 3}
+  - key: placeholder:SPELL_Continuous
+    sprite: {fileID: 21300000, guid: f09d6448780d4f24182e68204f2da919, type: 3}
+  - key: placeholder:SPELL_Counter
+    sprite: {fileID: 21300000, guid: 71a425d91da4c4345b21b154463f20ae, type: 3}
+  - key: placeholder:SPELL_Equip
+    sprite: {fileID: 21300000, guid: 7bda2111ccb2e90478233aa7ae4beff7, type: 3}
+  - key: placeholder:SPELL_Field
+    sprite: {fileID: 21300000, guid: 990584b2b3099174ab13d10178e9a712, type: 3}
+  - key: placeholder:SPELL_Normal
+    sprite: {fileID: 21300000, guid: 110058a7d67ac5a4fb3d3c61a6647b7d, type: 3}
+  - key: placeholder:SPELL_Quick
+    sprite: {fileID: 21300000, guid: ab0b8651c74f8ab4da6c5dfe4e0766c0, type: 3}
+  - key: placeholder:SPELL_Ritual
+    sprite: {fileID: 21300000, guid: f349f797ba84dcc4e8b2444ac07e4679, type: 3}
+  - key: placeholder:TRAP
+    sprite: {fileID: 21300000, guid: 67cffa73ad41ce64183dacc7cf4e65d1, type: 3}
+  - key: placeholder:TRAP_Continuous
+    sprite: {fileID: 21300000, guid: 218f951209c1d3e4fb53c6f8bfc163fd, type: 3}
+  - key: placeholder:TRAP_Counter
+    sprite: {fileID: 21300000, guid: f4c4119982b69a543a9f02a08c17d3ae, type: 3}
+  - key: placeholder:TRAP_Equip
+    sprite: {fileID: 21300000, guid: 81713a615889da540bd9be47002c7051, type: 3}
+  - key: placeholder:TRAP_Field
+    sprite: {fileID: 21300000, guid: cf264f21f1ac12a4abf6aa1546124b83, type: 3}
+  - key: placeholder:TRAP_Normal
+    sprite: {fileID: 21300000, guid: 707cf5337286ccf4d8039e07ad51c08d, type: 3}
+  - key: placeholder:TRAP_Quick
+    sprite: {fileID: 21300000, guid: 38c4f046e57da9447b459d7ff234bcc7, type: 3}
+  - key: placeholder:TRAP_Ritual
+    sprite: {fileID: 21300000, guid: 3eef8707cb057c54ebc8b52a5586be05, type: 3}
+  - key: placeholder:WATER
+    sprite: {fileID: 21300000, guid: 658544c05696dae4da28b209eee8a40e, type: 3}
+  - key: placeholder:WIND
+    sprite: {fileID: 21300000, guid: c7d8770457ed2b24aa50650c77bd28a0, type: 3}
+  - key: ui:Icon_Back
+    sprite: {fileID: 21300000, guid: d2514f0ea69a1a64ea538792618d7ce8, type: 3}
+  - key: ui:Icon_Check
+    sprite: {fileID: 21300000, guid: a69a4b0e403e7a4449c0e2f3ce1cdbd1, type: 3}
+  - key: ui:Icon_Chevron
+    sprite: {fileID: 21300000, guid: 227d9c085743ae548b29435c3f15ed9a, type: 3}
+  - key: ui:Icon_Close
+    sprite: {fileID: 21300000, guid: 5e286d92345d618429cad521757a7599, type: 3}
+  - key: ui:Icon_Copy
+    sprite: {fileID: 21300000, guid: 6c2a53559cbbe2440b22729ce7d37434, type: 3}
+  - key: ui:Icon_Counter
+    sprite: {fileID: 21300000, guid: 99718b8259ac84c49ba1165fd25b4cb1, type: 3}
+  - key: ui:Icon_Dot
+    sprite: {fileID: 21300000, guid: 9c200b5f53bcd634b9665bc4cd683c9d, type: 3}
+  - key: ui:Icon_Filter
+    sprite: {fileID: 21300000, guid: 06b377f07f57c444a9d4018a8965badf, type: 3}
+  - key: ui:Icon_Minus
+    sprite: {fileID: 21300000, guid: 0eb3dbb1a6aa6c841b1c5fe7d5edf436, type: 3}
+  - key: ui:Icon_Paste
+    sprite: {fileID: 21300000, guid: f68f31ad3b68a2749ae1359d4f2fb571, type: 3}
+  - key: ui:Icon_Plus
+    sprite: {fileID: 21300000, guid: 076f8366de7c68a469da3cbdf3272eea, type: 3}
+  - key: ui:Icon_Quick
+    sprite: {fileID: 21300000, guid: b50232d47423a634e91e9979b28da3ba, type: 3}
+  - key: ui:Icon_Search
+    sprite: {fileID: 21300000, guid: 462e47759296627459fc1d2484d32509, type: 3}
+  - key: ui:Icon_Sort
+    sprite: {fileID: 21300000, guid: f60e8c5d49c7cfb44b02fd327f563ca3, type: 3}
+  - key: ui:Icon_Trash
+    sprite: {fileID: 21300000, guid: b053c84a9d5453a4e9be80256afc3b1f, type: 3}
+  - key: ui:Icon_Undo
+    sprite: {fileID: 21300000, guid: d87b8ef17b54c2745a560831e9b52cec, type: 3}
